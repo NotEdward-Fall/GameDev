@@ -1,4 +1,4 @@
-#GameDev using Unity 6
+# GameDev using Unity 6
 This repository contains some of the core scripts from my game dev project. Its purpose is to showcase my C# skills applied in action
 
 Scripts Included:
